@@ -104,8 +104,8 @@ Backend is an Express + TypeScript app (`/backend`) and frontend is React + Vite
 1. Clone repository:
 
    ```bash
-   git clone https://github.com/Cauebf/mern-ecommerce.git
-   cd mern-ecommerce
+   git clone https://github.com/surjeetkumar8006/MERN_Ecommerce
+   cd MERN_Ecommerce
    ```
 
 2. Install dependencies:
@@ -225,13 +225,13 @@ Contributions are welcome!
 
 Please test major flows (signup/login, checkout, admin product actions) before submitting PRs.
 
-## 💬 Contact
 
-For any inquiries or collaboration opportunities, feel free to reach out via:
+<img width="1877" height="868" alt="image" src="https://github.com/user-attachments/assets/03f7858a-a3d3-46be-91fb-10c2a936744d" />
+<img width="897" height="833" alt="image" src="https://github.com/user-attachments/assets/2b653ca5-92b5-4f69-aa30-710fe8778253" />
+<img width="1886" height="862" alt="image" src="https://github.com/user-attachments/assets/a4da24ad-f454-414e-ab82-d4a7ab84e72b" />
+<img width="1333" height="401" alt="image" src="https://github.com/user-attachments/assets/6cccd57d-3079-4480-b445-a45be5bbe10c" />
+<img width="1712" height="835" alt="image" src="https://github.com/user-attachments/assets/423e36ea-f850-4c37-857f-f41f1e00e4bc" />
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cauebrolesef@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cauebrolesef/)
-[![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cauebf_/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cauebf)
 
-<p align="right">(<a href="#mern-e-commerce-️">back to top</a>)</p>
+
+
